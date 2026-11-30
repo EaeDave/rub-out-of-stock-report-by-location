@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/EaeDave/rub-out-of-stock-report-by-location#readme",
   "dependencies": {
-    "dotenv": "^17.2.2",
-    "selenium-webdriver": "^4.35.0"
+    "dotenv": "^18.0.10",
+    "selenium-webdriver": "^4.54.0"
   }
 }
